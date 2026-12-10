@@ -3,7 +3,8 @@
 
 Writes the single-line joke stored in entry.txt to /output/entry.txt
 after checking the competition gate (1-240 characters, one printable
-line). Deterministic, no network.
+line, not only whitespace). Deterministic, no network. The program only
+validates and copies the joke; it never rewrites it.
 """
 from pathlib import Path
 
