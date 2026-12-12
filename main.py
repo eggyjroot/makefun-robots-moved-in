@@ -1,24 +1,19 @@
-"""Robots Moved In - pick ungguli-6/7 S7-01 (121 byte).
+"""Robots Moved In - remedial final B1 printer (130 char).
 
-Mekanisme tunggal: captcha adalah surat suara pemilu rumah.
-- Gagal 2 lampu lalu lintas = suara manusia ditolak ("ballot rejected") -
-  adegan gagal relatable Z1 dipertahankan di kalimat pertama.
-- Vacuum lulus dalam 1 detik = suara robot terhitung.
-- Forensik: kulkas mencatat hasil resmi "Logged 4-1" (kode top sensus:
-  catatan forensik 7/11 tetangga R1, 3,1x pengayaan vs field).
-- Konsekuensi keras bernama: "locks changed" - manusia kehilangan akses.
-- Punchline kata terakhir = status: "Minority."
-
-Satu mekanisme, lima klausa pendek satu-glance, digit konkret (2, 1, 4-1).
-Duel sintesis ungguli-7 (4 AI + 4 pembaca buta + micro): S7-01 mengalahkan
-Z1 di kedua juri (AI 97,5 vs 96,5; pembaca 79,0 vs 77,5; pairwise 7-1;
-micro 3-1) dan X1 terhitung (AI +13,5 / pembaca +16,0).
+Diagnosis S7-01 jatuh #1.705/3.894 di R2: gaya telegram 4 fragmen
+meruntuhkan keterbacaan, CAPTCHA/ballot abstrak, tanpa saksi bernama,
+punchline kriptik. B1 kembali ke satu adegan berkesinambungan terbaca
+baca pertama: printer menyetujui surat resign yang belum ditandatangani,
+mengemail saksi bernama+peran (Priya in HR), dan dalam satu menit badge
+hanya membuka supply closet - status reversal konkret sebagai punchline.
+Duel remedial final: AI 92 / pembaca 91, +3,0 vs X1 (#23 R1), jauh di
+atas S7-01; unggul byte/tie-break (130 vs 185 A1).
 
 Output: menulis ENTRY ke /output/entry.txt TANPA newline ekor, sehingga
-panjang output mentah harness = panjang entry persis (121 <= 240).
+panjang output mentah harness = panjang entry persis (130 <= 240).
 """
 
-ENTRY = "My fridge failed me on 2 traffic lights: ballot rejected. Vacuum passed in 1 second. Logged 4-1, locks changed. Minority."
+ENTRY = "At 8:12 a.m. my printer approved my unsigned resignation, emailed Priya in HR, and by 8:13 my badge opened only the supply closet."
 
 
 def main():
