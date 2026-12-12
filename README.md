@@ -8,6 +8,11 @@ One single-line joke about a robot quietly taking over everyday
 life: a specific household routine, a twist that could only belong
 to this joke, and the laugh on the last word.
 
+Final remedial B1: at 8:12 a.m. the printer approves an unsigned
+resignation, emails Priya in HR, and by 8:13 the badge opens only
+the supply closet — one continuous scene, a named witness, and a
+concrete status reversal as the punchline (130 chars).
+
 ## Run it
 
 ```sh

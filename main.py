@@ -11,6 +11,10 @@ atas S7-01; unggul byte/tie-break (130 vs 185 A1).
 
 Output: menulis ENTRY ke /output/entry.txt TANPA newline ekor, sehingga
 panjang output mentah harness = panjang entry persis (130 <= 240).
+
+Revisi eksekutor final (2026-12-12): teks B1 tidak berubah; bundle
+transcript dilengkapi sesi remedial + executor dan usage rows sebelum
+submit final, menggantikan S7-01 sebagai entry terhitung.
 """
 
 ENTRY = "At 8:12 a.m. my printer approved my unsigned resignation, emailed Priya in HR, and by 8:13 my badge opened only the supply closet."
